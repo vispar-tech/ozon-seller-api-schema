@@ -40509,7 +40509,7 @@
           "product_ids": {
             "description": "Список идентификаторов товаров в системе Ozon — `product_id`.",
             "example": [
-              1234567890
+              "1234567890"
             ],
             "items": {
               "format": "int64",
@@ -66227,7 +66227,9 @@
           "content": {
             "application/json": {
               "example": {
-                "product_ids": 88787267123
+                "product_ids": [
+                  "88787267123"
+                ]
               },
               "schema": {
                 "$ref": "#/components/schemas/v1ProductActionTimerUpdateRequest"
